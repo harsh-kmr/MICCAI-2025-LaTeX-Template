@@ -12,8 +12,7 @@ It consists of the following files:
 
   llncs.cls          the LaTeX2e document class
 
-  MICCAI2025 paper template.tex    template for MICCAI 2025 submission
-
+  samplepaper.tex    a sample paper
   fig1.eps           a figure used in the sample paper
 
   llncsdoc.pdf       the documentation of the class (PDF version)

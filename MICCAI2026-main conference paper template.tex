@@ -20,9 +20,12 @@
 %
 \begin{document}
 %
-\title{Contributing Title}
+\title{Your MICCAI Paper Title}
+%\titlerunning{Abbreviated paper title}
+% If the paper title is too long for the running head, you can set
+% an abbreviated paper title here
 %
-\begin{comment}  %% Removed for anonymized MICCAI 2025 submission
+\begin{comment}  %% Removed for anonymized MICCAI submission
 \author{First Author\inst{1}\orcidID{0000-1111-2222-3333} \and
 Second Author\inst{2,3}\orcidID{1111-2222-3333-4444} \and
 Third Author\inst{3}\orcidID{2222--3333-4444-5555}}
@@ -40,12 +43,11 @@ ABC Institute, Rupert-Karls-University Heidelberg, Heidelberg, Germany\\
 
 \end{comment}
 
-\author{Anonymized Authors}  %% Added for anonymized MICCAI 2025 submission
+\author{Anonymized Authors}  %% Added for anonymized MICCAI submission
 \authorrunning{Anonymized Author et al.}
 \institute{Anonymized Affiliations \\
     \email{email@anonymized.com}}
-
-    
+  
 \maketitle              % typeset the header of the contribution
 %
 \begin{abstract}
@@ -60,22 +62,25 @@ The abstract should briefly summarize the contents of the paper in 150--250 word
 %
 \section{Important Messages to MICCAI Authors}
 
-This is a modified version of Springer's LNCS template suitable for anonymized MICCAI 2025 main conference submissions. The author section has already been anonymized for you.  You cannot remove the author section to gain extra writing space.  You must not remove the abstract and the keyword sections in your submission.
+This is a modified version of Springer's LNCS template suitable for anonymized MICCAI 2026 main conference submissions. The author section has already been anonymized for you.  You cannot remove the author section to gain extra writing space.  You must not remove the abstract and keyword sections in your submission.
 
-To avoid an accidental anonymity breach, you are not required to include the acknowledgments and the Disclosure of Interest sections for the initial submission phase.  If your paper is accepted, you must reinsert these sections to your final paper. 
+To avoid an accidental anonymity breach, you are not required to include the \textbf{Acknowledgments} and the \textbf{Disclosure of Interest} sections for the initial submission phase.  If your paper is accepted, you must reinsert these sections in your final paper.  If you opted to include these sections in the initial submission phase, they will count toward the 8-page limit.
 
 To avoid desk rejection of your paper, you are encouraged to read "Avoiding Desk Rejection" by the MICCAI submission platform manager.  A few important rules are summarized below for your reference:  
 \begin{enumerate}
-    \item Do not modify or remove the provided anonymized author section.
-    \item Do not remove the abstract and keyword sections to gain extra writing space. Authors must provide at least one keyword.
+    \item Do not modify or remove the provided anonymized author section except for inserting your paper ID.
+    \item Do not remove the keyword section to gain extra writing space. Authors must provide at least one keyword.
+    \item Do not remove the abstract sections to gain extra writing space. 
     \item Inline figures (wrapping text around a figure) are not allowed.
-    \item Authors are not allowed to change the default margins, font size, font type, and document style.  If you are using any additional packages, it is the author's responsibility that any additional packages do not inherently change the document's layout.
-    \item It is prohibited to use commands such as \verb|\vspace| and \verb|\hspace| to reduce the pre-set white space in the document.
+    \item Authors are not allowed to change the default margins, font size, font type, and document style.  If you are using any additional packages, it is the author's responsibility to ensure they do not inherently alter the document's layout.
+    \item It is prohibited to use commands such as \verb|\vspace| and \verb|\hspace| to reduce the pre-set white space in the document.  Shrinking the white space between your figures/tables and their captions, and between sections and subsections, is strictly prohibited.
     \item Please make sure your figures and tables do not span into the margins.
-    \item If you have tables, the smallest font size allowed is 8pt.
-    \item Please ensure your paper is properly anonymized.  Refer to your previously published paper in the third person.  Data collection location and private dataset should be masked.
-    \item Your paper must not exceed the page limit.  You can have 8 pages of the main content (text (including paper title, author section, abstract, keyword section), figures and tables, and conclusion) plus up to 2 pages of references.  The reference section does not need to start on a new page.  If you include the acknowledgments and the Disclosure of Interest sections, these two sections are considered part of the main content.
-    \item If you submit supplementary material, please note that reviewers are encouraged but not required to read it.  The main paper should be self-contained.  *NEW* Supplementary materials are limited to multimedia content (e.g., videos) as warranted by the technical application (e.g. robotics, surgery, ….). These files should not display any proofs, analysis, or additional results, and should not show any identification markers either. Violation of this guideline will lead to desk rejection. PDF files may NOT be submitted as supplementary materials in 2025 unless authors are citing a paper that has not yet been published.  In such a case, authors are required to submit an anonymized version of the cited paper.
+    \item If you have tables, the smallest font size allowed is 8pt.  Your tables should not be inserted as figures.
+    \item Please ensure your paper is properly anonymized.  Refer to your previously published paper in the third person.  Data collection location of private dataset should be masked.
+        \item  If you are including a link to your code repository or datasets or submitting supplementary materials, you must ensure your repository and supplementary materials are anonymized.
+    \item Your paper must not exceed the page limit.  You can have 8 pages of the main content (text (including paper title, author section, abstract, keyword section), figures and tables, conclusion, acknowledgment and disclaimer) plus up to 2 pages of references.  The reference section does not need to start on a new page.  
+    \item *Beginning in 2025* 
+    Supplementary materials are limited to multimedia content (e.g., videos) as warranted by the technical application (e.g., robotics, surgery, ...). These files should not display any proofs, analysis, additional results, or embedded slides, and should not show any identification markers either. Violation of this guideline will lead to desk rejection. PDF files may not be submitted as supplementary materials in 2026 unless authors are citing a paper that has not yet been published. In such a case, authors are required to submit an anonymized version of the cited paper. ACs will perform checks to ensure the integrity.
 \end{enumerate}
 
 
@@ -111,6 +116,23 @@ Title (centered) &  {\Large\bfseries Lecture Notes} & 14 point, bold\\
 \end{tabular}
 \end{table}
 
+
+\begin{table}
+\caption{Test table.}\label{tab2}
+%\scalebox{0.8}
+{
+\begin{tabular}{|l|l|l|}
+\hline
+Heading level &  Example & Font size and style\\
+\hline
+\small small &  {\Large\bfseries Lecture Notes} & 14 point, bold\\
+\tiny tiny &  {\large\bfseries 1 Introduction} & 12 point, bold\\
+\normalfont normal & {\bfseries 2.1 Printing Area} & 10 point, bold\\
+\fontsize{8}{9} 8pt & {\bfseries Run-in Heading in Bold.} Text follows & 10 point, bold\\
+\scriptsize script & {\itshape Lowest Level Heading.} Text follows & 10 point, italic\\
+\hline
+\end{tabular}}
+\end{table}
 
 \noindent Displayed equations are centered and set on a separate
 line.
@@ -151,10 +173,10 @@ and a homepage~\cite{ref_url1}. Multiple citations are grouped
 \cite{ref_article1,ref_lncs1,ref_book1},
 \cite{ref_article1,ref_book1,ref_proc1,ref_url1}.
 
-\begin{comment}  %% removed for anonymized MICCAI 2025 submission.
+ %% removed for anonymized MICCAI submission.
     
-    % The following acknowledgement and disclaimer sections should be removed for the double-blind review process.  
-    % If and when your paper is accepted, reinsert the acknowledgement and the disclaimer clause in your final camera-ready version.
+    % The following acknowledgement and disclaimer sections can be removed for the double-blind review process.  If and when your paper is accepted, reinsert the acknowledgement and the disclaimer clause in your final camera-ready version.
+    % IF you opted to include the acknowledgement and disclaimer sections, they will count towards the 8-page limit.
 
 \begin{credits}
 \subsubsection{\ackname} A bold run-in heading in small font size at the end of the paper is
@@ -173,7 +195,7 @@ grants from Company W. Author B has received a speaker honorarium from
 Company X and owns stock in Company Y. Author C is a member of committee Z.
 \end{credits}
 
-\end{comment}
+
 %
 % ---- Bibliography ----
 %
